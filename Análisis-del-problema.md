@@ -12,4 +12,5 @@ Prazer es una empresa fabricante y distribuidora de alimentos. Actualmente Praze
 
 * Tener un registro organizado de todo su inventario y que se actualice constantemente con el flujo de las ventas.
 * Buscar que la información quede resguardada de manera más segura y eficiente a la hora de recuperar la información.
-* Reducir el proceso para que el vendedor haga directamente la factura. 
+* Reducir el proceso para que el vendedor haga directamente la factura.
+* Generar remisiones de las ventas (Facturas no electrónicas)
