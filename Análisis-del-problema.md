@@ -14,3 +14,12 @@ Prazer es una empresa fabricante y distribuidora de alimentos. Actualmente Praze
 * Buscar que la información quede resguardada de manera más segura y eficiente a la hora de recuperar la información.
 * Reducir el proceso para que el vendedor haga directamente la factura.
 * Generar remisiones de las ventas (Facturas no electrónicas)
+
+## Reglas de negocio
+
+* Las facturas deben incluir la información completa del cliente, el detalle de los productos o servicios, y el monto total a pagar.
+* El sistema debe realizar seguimiento del stock de productos disponibles.
+* Se debe actualizar el inventario de productos cada vez que se realiza una factura.
+* El único usuario permitido para usar todos los módulos del sistema es el administrador.
+* Generar informes sobre las ventas y los inventarios, y que estos puedan ser exportados a un pdf.
+
