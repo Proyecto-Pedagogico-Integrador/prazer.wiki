@@ -22,4 +22,3 @@ Prazer es una empresa fabricante y distribuidora de alimentos. Actualmente Praze
 * Se debe actualizar el inventario de productos cada vez que se realiza una factura.
 * El único usuario permitido para usar todos los módulos del sistema es el administrador.
 * Generar informes sobre las ventas y los inventarios, y que estos puedan ser exportados a un pdf.
-
